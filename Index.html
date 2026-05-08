@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tablas de Entidades</title>
+<style>
+  body { 
+    background-color: black; 
+    color: white; 
+    font-family: sans-serif; 
+    padding: 20px; 
+  }
+  
+  table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    border: 1px solid white; 
+    margin-bottom: 30px; 
+  }
+  
+  th, td { 
+    border: 1px solid white; 
+    padding: 10px; 
+    text-align: left; 
+  }
+
+  .menu { margin-bottom: 30px; }
+  
+  .boton { 
+    display: inline-block; 
+    background: #333; 
+    color: white; 
+    padding: 10px 15px; 
+    margin: 5px; 
+    text-decoration: none; 
+    border: 1px solid white;
+    border-radius: 4px;
+  }
+  
+  .boton:hover {
+    background: #555;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Diseño de Tablas</h1>
+
+  <!-- Menú de navegación -->
+  <div class="menu">
+    <a href="#t1" class="boton">1. Empleado</a>
+    <a href="#t2" class="boton">2. Proveedor</a>
+    <a href="#t3" class="boton">3. Ventas</a>
+    <a href="#t4" class="boton">4. Producto</a>
+    <a href="#t5" class="boton">5. Compras</a>
+    <a href="#t6" class="boton">6. Maquinaria</a>
+    <a href="#t7" class="boton">7. Accionista</a>
+  </div>
+
+  <!-- Tabla 1 -->
+  <h2 id="t1">1. Entidad: Empleado</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>Código ID</td><td>Numérico</td><td>Auto general</td><td>000001</td></tr>
+    <tr><td>Nombre</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Juan Pérez</td></tr>
+    <tr><td>Apellido</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Rodríguez</td></tr>
+    <tr><td>Cédula</td><td>Numérico</td><td>No deja en blanco</td><td>001-0000000-0</td></tr>
+    <tr><td>Cargo</td><td>Alfanumérico</td><td>No deja vacío</td><td>Gerente</td></tr>
+    <tr><td>Teléfono</td><td>Alfanumérico</td><td>No deja en blanco</td><td>809-000-0000</td></tr>
+    <tr><td>Sueldo</td><td>Numérico</td><td>No deja vacío</td><td>25000</td></tr>
+  </table>
+
+  <!-- Tabla 2 -->
+  <h2 id="t2">2. Entidad: Proveedor</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>Código ID</td><td>Numérico</td><td>Auto general</td><td>PR-001</td></tr>
+    <tr><td>Empresa</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Distribuidora X</td></tr>
+    <tr><td>RNC</td><td>Numérico</td><td>No deja vacío</td><td>131-12345-1</td></tr>
+    <tr><td>Dirección</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Av. Libertad #10</td></tr>
+    <tr><td>Teléfono</td><td>Alfanumérico</td><td>No deja en blanco</td><td>829-000-0000</td></tr>
+    <tr><td>E-mail</td><td>Alfanumérico</td><td>No deja en blanco</td><td>info@prov.com</td></tr>
+  </table>
+
+  <!-- Tabla 3 -->
+  <h2 id="t3">3. Entidad: Ventas</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>No. Factura</td><td>Numérico</td><td>Auto general</td><td>000540</td></tr>
+    <tr><td>Fecha</td><td>Alfanumérico</td><td>No deja vacío</td><td>13/04/2026</td></tr>
+    <tr><td>ID Cliente</td><td>Numérico</td><td>No deja en blanco</td><td>000001</td></tr>
+    <tr><td>Total</td><td>Numérico</td><td>No deja vacío</td><td>1500.00</td></tr>
+    <tr><td>Tipo Pago</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Efectivo</td></tr>
+  </table>
+
+  <!-- Tabla 4 -->
+  <h2 id="t4">4. Entidad: Producto</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>Código Prod</td><td>Alfanumérico</td><td>Auto general</td><td>PROD-015</td></tr>
+    <tr><td>Descripción</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Laptop HP 15"</td></tr>
+    <tr><td>Existencia</td><td>Numérico</td><td>No deja vacío</td><td>45</td></tr>
+    <tr><td>Precio Venta</td><td>Numérico</td><td>No deja en blanco</td><td>35000.00</td></tr>
+    <tr><td>Categoría</td><td>Alfanumérico</td><td>No deja vacío</td><td>Electrónica</td></tr>
+  </table>
+
+  <!-- Tabla 5 -->
+  <h2 id="t5">5. Entidad: Compras</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>ID Compra</td><td>Numérico</td><td>Auto general</td><td>000892</td></tr>
+    <tr><td>ID Proveedor</td><td>Numérico</td><td>No deja en blanco</td><td>PR-001</td></tr>
+    <tr><td>Cantidad</td><td>Numérico</td><td>No deja vacío</td><td>100</td></tr>
+    <tr><td>Costo Unit.</td><td>Numérico</td><td>No deja en blanco</td><td>25000.00</td></tr>
+    <tr><td>Fecha Recib.</td><td>Alfanumérico</td><td>No deja en blanco</td><td>07/05/2026</td></tr>
+  </table>
+
+  <!-- Tabla 6 -->
+  <h2 id="t6">6. Entidad: Maquinaria</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>Serial ID</td><td>Alfanumérico</td><td>No deja en blanco</td><td>SN-9988</td></tr>
+    <tr><td>Nombre</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Horno Industrial</td></tr>
+    <tr><td>Marca</td><td>Alfanumérico</td><td>No deja vacío</td><td>Samsung</td></tr>
+    <tr><td>Estado</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Operativo</td></tr>
+    <tr><td>Últ. Mant.</td><td>Alfanumérico</td><td>No deja vacío</td><td>01/01/2026</td></tr>
+  </table>
+
+  <!-- Tabla 7 -->
+  <h2 id="t7">7. Entidad: Accionista</h2>
+  <table>
+    <tr><th>Datos</th><th>Tipo</th><th>Restricciones</th><th>Formato</th></tr>
+    <tr><td>ID Socio</td><td>Numérico</td><td>Auto general</td><td>S-10</td></tr>
+    <tr><td>Nombre</td><td>Alfanumérico</td><td>No deja en blanco</td><td>Luis</td></tr>
+    <tr><td>% Acciones</td><td>Numérico</td><td>No deja vacío</td><td>25%</td></tr>
+    <tr><td>Capital</td><td>Numérico</td><td>No deja en blanco</td><td>500000</td></tr>
+  </table>
+
+</body>
+</html>
